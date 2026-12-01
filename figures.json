@@ -1,0 +1,487 @@
+{
+  "source": "https://allyela.com/directory/figures",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "reading_date": "2026-11-23",
+  "rows": [
+    {
+      "section": "disclosure",
+      "item": "Give their commission as a figure",
+      "agencies": 46,
+      "total": 234,
+      "share_percent": 20,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "disclosure",
+      "item": "Name the company or person legally responsible",
+      "agencies": 93,
+      "total": 234,
+      "share_percent": 40,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "disclosure",
+      "item": "Publish contract length or how to leave",
+      "agencies": 120,
+      "total": 234,
+      "share_percent": 51,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "disclosure",
+      "item": "Say something about who holds the logins or owns the account",
+      "agencies": 126,
+      "total": 234,
+      "share_percent": 54,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "disclosure",
+      "item": "Link to a legal notice or terms",
+      "agencies": 116,
+      "total": 234,
+      "share_percent": 50,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "rating",
+      "item": "High (70 to 100)",
+      "agencies": 58,
+      "total": 234,
+      "share_percent": 25,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "rating",
+      "item": "Medium (40 to 69)",
+      "agencies": 46,
+      "total": 234,
+      "share_percent": 20,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "rating",
+      "item": "Low (below 40)",
+      "agencies": 130,
+      "total": 234,
+      "share_percent": 56,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "United States",
+      "agencies": 51,
+      "total": 234,
+      "share_percent": 22,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "United Kingdom",
+      "agencies": 20,
+      "total": 234,
+      "share_percent": 9,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Germany",
+      "agencies": 12,
+      "total": 234,
+      "share_percent": 5,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Australia",
+      "agencies": 6,
+      "total": 234,
+      "share_percent": 3,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Italy",
+      "agencies": 6,
+      "total": 234,
+      "share_percent": 3,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Spain",
+      "agencies": 6,
+      "total": 234,
+      "share_percent": 3,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Switzerland",
+      "agencies": 6,
+      "total": 234,
+      "share_percent": 3,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "France",
+      "agencies": 5,
+      "total": 234,
+      "share_percent": 2,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Canada",
+      "agencies": 4,
+      "total": 234,
+      "share_percent": 2,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Cyprus",
+      "agencies": 4,
+      "total": 234,
+      "share_percent": 2,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Netherlands",
+      "agencies": 4,
+      "total": 234,
+      "share_percent": 2,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Poland",
+      "agencies": 4,
+      "total": 234,
+      "share_percent": 2,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Romania",
+      "agencies": 4,
+      "total": 234,
+      "share_percent": 2,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Brazil",
+      "agencies": 2,
+      "total": 234,
+      "share_percent": 1,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Colombia",
+      "agencies": 2,
+      "total": 234,
+      "share_percent": 1,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Czechia",
+      "agencies": 2,
+      "total": 234,
+      "share_percent": 1,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Mexico",
+      "agencies": 2,
+      "total": 234,
+      "share_percent": 1,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Argentina",
+      "agencies": 1,
+      "total": 234,
+      "share_percent": 0,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Georgia",
+      "agencies": 1,
+      "total": 234,
+      "share_percent": 0,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Hong Kong",
+      "agencies": 1,
+      "total": 234,
+      "share_percent": 0,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Hungary",
+      "agencies": 1,
+      "total": 234,
+      "share_percent": 0,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "South Africa",
+      "agencies": 1,
+      "total": 234,
+      "share_percent": 0,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Ukraine",
+      "agencies": 1,
+      "total": 234,
+      "share_percent": 0,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "United Arab Emirates",
+      "agencies": 1,
+      "total": 234,
+      "share_percent": 0,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "country",
+      "item": "Not stated on the website",
+      "agencies": 87,
+      "total": 234,
+      "share_percent": 37,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "OnlyFans",
+      "agencies": 227,
+      "total": 234,
+      "share_percent": 97,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "Instagram",
+      "agencies": 130,
+      "total": 234,
+      "share_percent": 56,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "TikTok",
+      "agencies": 114,
+      "total": 234,
+      "share_percent": 49,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "X",
+      "agencies": 89,
+      "total": 234,
+      "share_percent": 38,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "Reddit",
+      "agencies": 88,
+      "total": 234,
+      "share_percent": 38,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "Fansly",
+      "agencies": 61,
+      "total": 234,
+      "share_percent": 26,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "Fanvue",
+      "agencies": 26,
+      "total": 234,
+      "share_percent": 11,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "YouTube",
+      "agencies": 23,
+      "total": 234,
+      "share_percent": 10,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "MYM",
+      "agencies": 21,
+      "total": 234,
+      "share_percent": 9,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "Telegram",
+      "agencies": 17,
+      "total": 234,
+      "share_percent": 7,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "LoyalFans",
+      "agencies": 12,
+      "total": 234,
+      "share_percent": 5,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "FanCentro",
+      "agencies": 11,
+      "total": 234,
+      "share_percent": 5,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "Snapchat",
+      "agencies": 8,
+      "total": 234,
+      "share_percent": 3,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "ManyVids",
+      "agencies": 7,
+      "total": 234,
+      "share_percent": 3,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "platform",
+      "item": "Twitch",
+      "agencies": 6,
+      "total": 234,
+      "share_percent": 3,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Account management",
+      "agencies": 217,
+      "total": 234,
+      "share_percent": 93,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Marketing",
+      "agencies": 216,
+      "total": 234,
+      "share_percent": 92,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Chatting",
+      "agencies": 206,
+      "total": 234,
+      "share_percent": 88,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Content strategy",
+      "agencies": 204,
+      "total": 234,
+      "share_percent": 87,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Social media",
+      "agencies": 178,
+      "total": 234,
+      "share_percent": 76,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Leak protection",
+      "agencies": 107,
+      "total": 234,
+      "share_percent": 46,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Content production",
+      "agencies": 79,
+      "total": 234,
+      "share_percent": 34,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Coaching",
+      "agencies": 58,
+      "total": 234,
+      "share_percent": 25,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "service",
+      "item": "Legal and admin",
+      "agencies": 50,
+      "total": 234,
+      "share_percent": 21,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "control",
+      "item": "Publish all four of commission, legal entity, contract or exit terms and account holder",
+      "agencies": 23,
+      "total": 234,
+      "share_percent": 10,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "control",
+      "item": "Publish none of those four",
+      "agencies": 55,
+      "total": 234,
+      "share_percent": 24,
+      "reading_date": "2026-11-23"
+    },
+    {
+      "section": "control",
+      "item": "Give a registration number for the company",
+      "agencies": 39,
+      "total": 234,
+      "share_percent": 17,
+      "reading_date": "2026-11-23"
+    }
+  ]
+}
