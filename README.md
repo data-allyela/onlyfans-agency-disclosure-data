@@ -4,7 +4,7 @@ Aggregated counts from a reading of the public websites of agencies that manage 
 
 - Report and latest figures: https://allyela.com/directory/figures
 - French version: https://allyela.com/fr/annuaire/chiffres
-- Reading date of this edition: 2026-11-23 (234 agency websites read)
+- Reading date of this edition: 2026-12-03 (300 agency websites; 234 were read on 2026-11-23 and not read again, 66 were read on 2026-12-03)
 
 ## Files
 
@@ -47,7 +47,9 @@ No agency is named and no row describes a single agency. The dataset holds count
 
 The counts and the chart are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please cite:
 
-> Allyela, "OnlyFans agency statistics 2026: what 234 agencies disclose", reading of 2026-11-23, https://allyela.com/directory/figures
+> Allyela, "OnlyFans agency statistics 2026: what 300 agencies disclose", reading of 2026-12-03, https://allyela.com/directory/figures, https://doi.org/10.5281/zenodo.24727205
+
+The same files are on [Zenodo](https://doi.org/10.5281/zenodo.24727205) (the DOI always points to the newest version), [Hugging Face](https://huggingface.co/datasets/allyela/onlyfans-agency-disclosure-statistics-2026), [Kaggle](https://www.kaggle.com/datasets/allyella/onlyfans-agency-disclosure-statistics-2026) and [GitHub](https://github.com/data-allyela/onlyfans-agency-disclosure-data).
 
 Some agency names and website addresses used to find the websites came from the OFAgencies open dataset, used under CC BY 4.0.
 
